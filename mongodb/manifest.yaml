@@ -27,10 +27,10 @@ spec:
         resources:
           requests:
             cpu: "50m"
-            memory: "120Mi"
+            memory: "128Mi"
           limits:
             cpu: "75m"
-            memory: "120Mi"
+            memory: "128Mi"
 ---
 apiVersion: v1
 kind: Service
