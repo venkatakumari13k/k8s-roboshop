@@ -27,7 +27,7 @@ spec:
         resources:
           requests:
             cpu: "50m"
-            memory: "128Mi"
+            memory: "120Mi"
           limits:
             cpu: "75m"
             memory: "120Mi"
